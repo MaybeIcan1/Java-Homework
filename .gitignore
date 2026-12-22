@@ -27,6 +27,9 @@ Thumbs.db
 # Office temporary lock files
 ~$*
 
+# Course reports are kept locally and are not uploaded to GitHub
+*.docx
+
 # Local secrets / notes
 .env
 *.local
