@@ -1,0 +1,29 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Runtime output
+runtime/
+logs/
+history/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets / notes
+.env
+*.local
