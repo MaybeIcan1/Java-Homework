@@ -24,6 +24,9 @@ history/
 .DS_Store
 Thumbs.db
 
+# Office temporary lock files
+~$*
+
 # Local secrets / notes
 .env
 *.local
